@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fruits of Life • 24/7 Fruit Dessert Vending Stations</title>
+    <meta
+      name="description"
+      content="Fruits of Life brings preservative-free, chef-crafted fresh fruit desserts, beverages, and zero-cost 24/7 vending stations powered by Dingo Vending Company."
+    />
+    <meta property="og:title" content="Fruits of Life • 24/7 Fruit Dessert Vending Stations" />
+    <meta
+      property="og:description"
+      content="Preservative-free fresh fruit desserts packaged airtight in recyclable PET cans with zero-cost station installation and automated expiry management."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="./css/tokens.css" />
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/animations.css" />
+    <link rel="stylesheet" href="./css/components.css" />
+    <link rel="stylesheet" href="./css/pages.css" />
+  </head>
+  <body>
+    <a href="#slide-2" class="sr-only">Skip cover to About Us</a>
+
+    <!-- Minimal Floating Deck Menu Trigger -->
+    <button
+      type="button"
+      class="deck-menu-btn"
+      aria-expanded="false"
+      aria-controls="deck-drawer"
+      aria-label="Open proposal navigation menu"
+    >
+      <span class="deck-menu-icon" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+      <span>Menu</span>
+    </button>
+
+    <!-- Subtle Vertical Slide Progress Rail -->
+    <nav class="slide-rail" aria-label="Slide index">
+      <a href="#slide-1" class="slide-rail-dot is-current" data-slide-target="slide-1" aria-label="Slide 1 Cover">01</a>
+      <a href="#slide-2" class="slide-rail-dot" data-slide-target="slide-2" aria-label="Slide 2 About Us">02</a>
+      <a href="#slide-3" class="slide-rail-dot" data-slide-target="slide-3" aria-label="Slide 3 About Product">03</a>
+      <a href="#slide-4" class="slide-rail-dot" data-slide-target="slide-4" aria-label="Slide 4 Product Range">04</a>
+      <a href="#slide-5" class="slide-rail-dot" data-slide-target="slide-5" aria-label="Slide 5 Zero-Cost Operation">05</a>
+      <a href="#slide-6" class="slide-rail-dot" data-slide-target="slide-6" aria-label="Slide 6 Automated Expiry">06</a>
+      <a href="#slide-7" class="slide-rail-dot" data-slide-target="slide-7" aria-label="Slide 7 Site Requirements">07</a>
+      <a href="#slide-8" class="slide-rail-dot" data-slide-target="slide-8" aria-label="Slide 8 Next Steps">08</a>
+    </nav>
+
+    <!-- Fullscreen Proposal Drawer Navigation -->
+    <div id="deck-drawer" class="deck-drawer" aria-hidden="true" aria-label="Navigation Drawer">
+      <div class="deck-drawer-head">
+        <span class="deck-drawer-brand">Fruits of Life</span>
+        <button type="button" class="deck-drawer-close" aria-label="Close navigation menu">Close ✕</button>
+      </div>
+
+      <div class="deck-drawer-grid">
+        <div>
+          <div class="deck-drawer-slides">
+            <a href="#slide-1" class="deck-drawer-link" data-roll><span class="deck-drawer-num">01</span> Cover — Fruits of Life</a>
+            <a href="#slide-2" class="deck-drawer-link" data-roll><span class="deck-drawer-num">02</span> About Us</a>
+            <a href="#slide-3" class="deck-drawer-link" data-roll><span class="deck-drawer-num">03</span> About The Product</a>
+            <a href="#slide-4" class="deck-drawer-link" data-roll><span class="deck-drawer-num">04</span> Product Range</a>
+            <a href="#slide-5" class="deck-drawer-link" data-roll><span class="deck-drawer-num">05</span> Zero-Cost Installation</a>
+            <a href="#slide-6" class="deck-drawer-link" data-roll><span class="deck-drawer-num">06</span> Automated Expiry Tech</a>
+            <a href="#slide-7" class="deck-drawer-link" data-roll><span class="deck-drawer-num">07</span> Site Requirements</a>
+            <a href="#slide-8" class="deck-drawer-link" data-roll><span class="deck-drawer-num">08</span> Next Steps</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="deck-drawer-foot">
+        <span>Powered by Dingo Vending Company · HSR Layout Sector 3, Bengaluru 560102</span>
+        <span>+91 8891281665 · skynetvendingtechnologies@gmail.com</span>
+      </div>
+    </div>
+
+    <main class="proposal-deck">
+      <!-- =================================================================
+           SLIDE 1 — HERO COVER (Matches PDF Page 1)
+           ================================================================= -->
+      <section id="slide-1" class="proposal-slide slide-cover" aria-label="Fruits of Life Cover">
+        <div class="slide-canvas">
+          <div class="hero-pane-left">
+            <img
+              src="./assets/images/fruit-crates.jpg"
+              alt="Fresh tropical and seasonal fruits arranged in crates — pomegranates, mangoes, berries, melons, and figs"
+            />
+          </div>
+          <div class="hero-pane-right">
+            <img
+              src="./assets/images/station-street.jpg"
+              alt="Fruits of Life yellow 24/7 automated fruit dessert vending station illuminated beside building glass"
+            />
+          </div>
+
+          <div class="hero-card">
+            <h1 class="hero-title" aria-label="FRUITS OF LIFE">
+              <span class="hero-title-line">FRUITS OF</span>
+              <span class="hero-title-line">LIFE</span>
+            </h1>
+            <div class="hero-divider" aria-hidden="true"></div>
+            <p class="hero-subtitle hero-subline-reveal">24/7 FRUIT DESSERT VENDING STATIONS</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 2 — ABOUT US (Matches PDF Page 2)
+           ================================================================= -->
+      <section id="slide-2" class="proposal-slide slide-about" aria-labelledby="heading-about-us">
+        <div class="slide-canvas">
+          <div class="slide-photo-col" data-reveal="clip">
+            <img
+              src="./assets/images/station-cafe.jpg"
+              alt="Fruits of Life vending station installed inside a contemporary indoor cafe courtyard"
+              data-parallax
+            />
+          </div>
+
+          <div class="about-seam-badge" data-reveal="scale">
+            <h2 id="heading-about-us">ABOUT<br />US</h2>
+          </div>
+
+          <div class="slide-about-yellow">
+            <div class="about-copy-stack">
+              <p data-reveal="delay-1">
+                FRUITS OF LIFE IS A BRAND CRAFTED FROM THE THOUGHTS OF NATURE'S EXOTICS, WHERE OUR
+                FRESH FRUIT- BASED DESSERTS ARE CURATED BY OUR TEAM OF EXPERTS, KEEPING ALL THE
+                SENSES OF THE PALATE, BUNDLED WITH THE SCIENCE OF CRAFTSMANSHIP.
+              </p>
+              <p data-reveal="delay-2">
+                WE BRING THIS NATURE-BOUND JOY TO YOUR DOORSTEP 24/7, WHETHER IT’S YOUR RESIDENTIAL
+                COMPLEX, PLACE OF WORK, GYM, ETC TO MAKE YOUR DAY DELIGHTFUL. WELCOME TO THE WORLD
+                OF FRUITS OF LIFE.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-bottom-bar">
+          <span class="slide-bar-num">2</span>
+          <div class="slide-bar-brand">
+            <span>FRUITS OF LIFE</span>
+            <span class="slide-bar-sep" aria-hidden="true"></span>
+            <span>POWERED BY: DINGO VENDING COMPANY</span>
+          </div>
+          <a href="#slide-3" class="slide-bar-arrow" aria-label="Next slide: About the Product">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+              <path d="M5 5L19 19" />
+              <path d="M19 8V19H8" />
+            </svg>
+          </a>
+        </footer>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 3 — ABOUT THE PRODUCT (Matches PDF Page 3)
+           ================================================================= -->
+      <section id="slide-3" class="proposal-slide slide-product" aria-labelledby="heading-about-product">
+        <div class="slide-canvas">
+          <div class="slide-photo-col" data-reveal="clip">
+            <img
+              src="./assets/images/chef-packing.jpg"
+              alt="Chef sealing fresh fruit desserts into clear airtight food-grade recyclable PET cans"
+              data-parallax
+            />
+          </div>
+
+          <div class="product-seam-badge" data-reveal="scale">
+            <h2 id="heading-about-product">ABOUT<br />PRODUCT</h2>
+            <div class="product-the-starburst starburst-spin-in" data-reveal="scale">
+              <svg viewBox="0 0 100 100" aria-hidden="true">
+                <polygon
+                  fill="#FBF572"
+                  points="50,2 60.5,17.7 78.2,11.2 77.5,30 95.7,35.2 84,50 95.7,64.8 77.5,70 78.2,88.8 60.5,82.3 50,98 39.5,82.3 21.8,88.8 22.5,70 4.3,64.8 16,50 4.3,35.2 22.5,30 21.8,11.2 39.5,17.7"
+                />
+              </svg>
+              <span>THE</span>
+            </div>
+          </div>
+
+          <div class="slide-product-yellow">
+            <p class="product-upper-copy" data-reveal="delay-1">
+              OUR PRODUCTS USE NO ADDED PRESERVATIVES AND ARE PACKAGED AIRTIGHT IN A FOOD-GRADE,
+              RECYCLABLE PET CAN, TO ENSURE THEY REMAIN AS FRESH AS THE DAY THEY WERE MADE.
+            </p>
+          </div>
+
+          <div class="product-bottom-strips">
+            <div class="product-strip-1" data-reveal="left">
+              <p>OUR PRODUCT HAS A SHELF<br />LIFE OF A WEEK AND ABOVE</p>
+            </div>
+            <div class="product-strip-2" data-reveal="right">
+              <p>
+                BUT WE REFILL OUR PRODUCTS ON A DAILY<br />
+                BASIS AS PER THE SALES TO ENSURE<br />
+                ENHANCED CUSTOMER EXPERIENCE
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-bottom-bar">
+          <span class="slide-bar-num">3</span>
+          <div class="slide-bar-brand">
+            <span>FRUITS OF LIFE</span>
+            <span class="slide-bar-sep" aria-hidden="true"></span>
+            <span>POWERED BY: DINGO VENDING COMPANY</span>
+          </div>
+          <a href="#slide-4" class="slide-bar-arrow" aria-label="Next slide: Product Range">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+              <path d="M5 5L19 19" />
+              <path d="M19 8V19H8" />
+            </svg>
+          </a>
+        </footer>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 4 — PRODUCT RANGE (Matches PDF Page 4)
+           ================================================================= -->
+      <section id="slide-4" class="proposal-slide slide-range" aria-labelledby="heading-product-range">
+        <div class="slide-canvas">
+          <div class="slide-photo-col" data-reveal="clip">
+            <img
+              src="./assets/images/cans-closeup.jpg"
+              alt="Close-up of chilled airtight PET cans layered with mango cream, strawberries, chocolate, and granola"
+              data-parallax
+            />
+          </div>
+
+          <div class="slide-range-yellow">
+            <div class="range-seam-badge" data-reveal="scale">
+              <h2 id="heading-product-range">PRODUCT<br />RANGE</h2>
+            </div>
+
+            <div class="range-col-desserts" data-reveal="delay-1">
+              <div class="range-green-bar">
+                <h3>FRUIT DESSERTS</h3>
+              </div>
+              <ul class="range-bullet-list">
+                <li>FRUIT CREAMS IN FRESH FRUIT</li>
+                <li>STRAWBERRIES WITH MELTED CHOCOLATE, IN SEASON</li>
+                <li>PUDDINGS</li>
+                <li>CAKES WITH FRESH FRUIT</li>
+                <li>OATMEAL YOGURT WITH FRESH FRUIT</li>
+              </ul>
+            </div>
+
+            <div class="range-col-beverages" data-reveal="delay-2">
+              <div class="range-green-bar">
+                <h3>BEVERAGES</h3>
+              </div>
+              <ul class="range-bullet-list">
+                <li>FRUIT COOLERS</li>
+                <li>SHAKES</li>
+                <li>ROSE MILK</li>
+              </ul>
+            </div>
+
+            <div class="range-col-custom" data-reveal="delay-2">
+              <div class="range-green-bar">
+                <h3>CUSTOMISED RANGE</h3>
+              </div>
+              <ul class="range-bullet-list">
+                <li>MEDITERRANEAN COLD SANDWICHES</li>
+                <li>COLD ITALIAN PASTAS</li>
+                <li>PASTA SALAD MEALS</li>
+                <li>JAPANESE SANDWICHES</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="range-footer-banner" data-reveal>
+            <p>OUR PRODUCTS AND MENU ARE INFINITE<br />TO CURATE AS PER YOUR NEEDS</p>
+          </div>
+        </div>
+
+        <footer class="slide-bottom-bar">
+          <span class="slide-bar-num">4</span>
+          <div class="slide-bar-brand">
+            <span>FRUITS OF LIFE</span>
+            <span class="slide-bar-sep" aria-hidden="true"></span>
+            <span>POWERED BY: DINGO VENDING COMPANY</span>
+          </div>
+          <a href="#slide-5" class="slide-bar-arrow" aria-label="Next slide: Zero-Cost Installation">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+              <path d="M5 5L19 19" />
+              <path d="M19 8V19H8" />
+            </svg>
+          </a>
+        </footer>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 5 — ZERO-COST INSTALLATION AND OPERATION (Matches PDF Page 5)
+           ================================================================= -->
+      <section id="slide-5" class="proposal-slide slide-zero" aria-labelledby="heading-zero-cost">
+        <div class="slide-canvas">
+          <div class="zero-circle-frame">
+            <img
+              src="./assets/images/station-courtyard.jpg"
+              alt="Fruits of Life vending machine placed cleanly inside an outdoor courtyard deck"
+            />
+          </div>
+
+          <div class="zero-right-col">
+            <h2 id="heading-zero-cost" class="zero-headline" data-reveal="right">
+              ZERO-COST INSTALLATION AND<br />OPERATION
+            </h2>
+
+            <div class="zero-red-box" data-reveal="delay-1">
+              <p>
+                <span class="zero-indent">OUR STATE-OF-THE-ART</span><br />
+                CLOUD-BASED TECHNOLOGY<br />
+                ENABLES US TO ENSURE<br />
+                SEAMLESS OPERATIONAL<br />
+                PROCEDURES REMOTELY FROM<br />
+                OUR CENTRALISED COMMAND<br />
+                CENTRE, ACROSS THE GLOBE
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-bottom-bar">
+          <span class="slide-bar-num">5</span>
+          <div class="slide-bar-brand">
+            <span>FRUITS OF LIFE</span>
+            <span class="slide-bar-sep" aria-hidden="true"></span>
+            <span>POWERED BY: DINGO VENDING COMPANY</span>
+          </div>
+          <a href="#slide-6" class="slide-bar-arrow" aria-label="Next slide: Automated Expiry Management">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+              <path d="M5 5L19 19" />
+              <path d="M19 8V19H8" />
+            </svg>
+          </a>
+        </footer>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 6 — AUTOMATED EXPIRY MANAGEMENT TECHNOLOGY (Matches PDF Page 6)
+           ================================================================= -->
+      <section id="slide-6" class="proposal-slide slide-expiry" aria-labelledby="heading-expiry-tech">
+        <div class="slide-canvas">
+          <div class="expiry-photo-frame" data-reveal="clip">
+            <img
+              src="./assets/images/station-interior-full.jpg"
+              alt="Interior display shelves inside a stocked Fruits of Life smart chilled vending station"
+              data-parallax
+            />
+          </div>
+
+          <div class="expiry-right-col">
+            <div class="expiry-red-banner" data-reveal="right">
+              <h2 id="heading-expiry-tech">
+                AUTOMATED EXPIRY MANAGEMENT<br />TECHNOLOGY
+              </h2>
+            </div>
+
+            <p class="expiry-copy" data-reveal="delay-1">
+              OUR SEAMLESS TECHNOLOGY ENSURES ERROR-FREE SHELF LIFE CONTROL MECHANISM WHEREIN EACH
+              PRODUCT DISPLAYED FOR SALE IS EARMARKED WITH A STIPULATED EXPIRY DATE AND SHELF LIFE,
+              AND THE MACHINE TAKES CONTROL OF MANAGING THE SALES, WHICH DEFIES THE CUSTOMER IN
+              ACCESSING AN EXPIRED PRODUCT FOR PURCHASE, AS THE SLOT SHALL BE DISABLED UPON READING
+              EXPIRY.
+            </p>
+          </div>
+        </div>
+
+        <footer class="slide-bottom-bar">
+          <span class="slide-bar-num">6</span>
+          <div class="slide-bar-brand">
+            <span>FRUITS OF LIFE</span>
+            <span class="slide-bar-sep" aria-hidden="true"></span>
+            <span>POWERED BY: DINGO VENDING COMPANY</span>
+          </div>
+          <a href="#slide-7" class="slide-bar-arrow" aria-label="Next slide: Site Requirements">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+              <path d="M5 5L19 19" />
+              <path d="M19 8V19H8" />
+            </svg>
+          </a>
+        </footer>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 7 — SITE REQUIREMENTS (Matches PDF Page 7)
+           ================================================================= -->
+      <section id="slide-7" class="proposal-slide slide-site" aria-labelledby="heading-site-req">
+        <div class="slide-canvas">
+          <div class="site-starburst-wrap starburst-spin-in" data-reveal="scale">
+            <svg class="site-starburst-svg" viewBox="0 0 200 200" aria-hidden="true">
+              <polygon
+                fill="#BA1D17"
+                points="100,4 114,34 140,12 141,46 174,36 161,68 195,73 171,98 197,118 164,130 181,160 146,158 148,191 117,175 104,197 86,174 58,192 55,159 22,171 36,138 5,134 29,108 4,88 36,76 19,46 54,48 52,15 83,31"
+              />
+            </svg>
+            <div class="site-starburst-title">
+              <h2 id="heading-site-req">SITE<br />REQUIREMENTS</h2>
+            </div>
+          </div>
+
+          <div class="site-right-col">
+            <div class="site-green-grid">
+              <div class="site-green-square tile-pop-in" data-reveal>
+                <span class="site-spec-k">HEIGHT</span>
+                <span class="site-spec-v">7FT</span>
+              </div>
+              <div class="site-green-square tile-pop-in" data-reveal="delay-1">
+                <span class="site-spec-k">WIDTH</span>
+                <span class="site-spec-v">5FT</span>
+              </div>
+              <div class="site-green-square tile-pop-in" data-reveal="delay-2">
+                <span class="site-spec-k">DEPTH</span>
+                <span class="site-spec-v">3.5FT</span>
+              </div>
+              <div class="site-green-square tile-pop-in" data-reveal="delay-3">
+                <span class="site-spec-k">POWER</span>
+                <span class="site-spec-v">16A</span>
+              </div>
+            </div>
+
+            <div class="site-red-note" data-reveal="delay-2">
+              <p>
+                The machine can be placed at any location approved by your management. We only
+                require 12-15 Sq. ft. of space to operate.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-bottom-bar">
+          <span class="slide-bar-num">7</span>
+          <div class="slide-bar-brand">
+            <span>FRUITS OF LIFE</span>
+            <span class="slide-bar-sep" aria-hidden="true"></span>
+            <span>POWERED BY: DINGO VENDING COMPANY</span>
+          </div>
+          <a href="#slide-8" class="slide-bar-arrow" aria-label="Next slide: Next Steps">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+              <path d="M5 5L19 19" />
+              <path d="M19 8V19H8" />
+            </svg>
+          </a>
+        </footer>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 8 — NEXT STEPS & CONTACT BAR (Matches PDF Page 8)
+           ================================================================= -->
+      <section id="slide-8" class="proposal-slide slide-next" aria-labelledby="heading-next-steps">
+        <img
+          class="next-bg-photo"
+          src="./assets/images/station-storefront.jpg"
+          alt="Fruits of Life vending machine operating beside a wooden framed glass entrance"
+          data-parallax
+        />
+        <div class="next-bg-scrim" aria-hidden="true"></div>
+
+        <div class="next-content">
+          <h2 id="heading-next-steps" class="next-top-heading" data-reveal>NEXT STEPS</h2>
+
+          <div class="next-body-block" data-reveal="delay-1">
+            <p>
+              WE SHALL CONCLUDE THE INSTALLATION PROCESS AS SOON AS A LOCATION IS IDENTIFIED AND
+              CONFIRMED BY THE CLIENT, AND THE NUMBER OF MACHINES REQUIRED BY THE CLIENT. THIS WILL
+              BE ACCOMPANIED BY A RECCE, PRODUCT SAMPLING, AND PERSONAL MEETINGS WITH THE MANAGEMENT
+              TO CONCLUDE THE ABOVE WITH UTMOST INSIGHT.
+            </p>
+          </div>
+        </div>
+
+        <footer class="next-frosted-footer">
+          <div class="next-footer-col-left">
+            <p class="next-footer-text">
+              NO. 1190/1, 4TH FLOOR, 22ND CROSS ROAD, HSR LAYOUT SECTOR 3, BENGALURU 560102
+            </p>
+          </div>
+          <div class="next-footer-col-right">
+            <a href="tel:+918891281665" class="next-footer-text next-footer-link" data-roll
+              >+91 8891281665</a
+            >
+            <a
+              href="mailto:skynetvendingtechnologies@gmail.com"
+              class="next-footer-text next-footer-link"
+              data-roll
+              >skynetvendingtechnologies@gmail.com</a
+            >
+          </div>
+        </footer>
+      </section>
+    </main>
+
+    <script src="./js/animations.js" defer></script>
+    <script src="./js/main.js" defer></script>
+  </body>
+</html>

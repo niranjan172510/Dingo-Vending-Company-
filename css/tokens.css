@@ -1,0 +1,60 @@
+/* ==========================================================================
+   Fruits of Life — Proposal Design Tokens
+   Exact Color & Typographic Fidelity to Fruits_of_life_proposal.pdf
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap');
+
+:root {
+  /* Exact Proposal Palette */
+  --pdf-yellow: #FBF572;
+  --pdf-yellow-deep: #F4EC4E;
+  --pdf-red: #BA1D17;
+  --pdf-red-dark: #8C130F;
+  --pdf-green: #135D17;
+  --pdf-green-dark: #0D4210;
+  --pdf-black: #000000;
+  --pdf-white: #FFFFFF;
+  --pdf-frosted: rgba(18, 18, 18, 0.56);
+
+  /* Semantic Mappings (for index slides + dedicated subpages) */
+  --bg-canvas: var(--pdf-yellow);
+  --bg-surface: var(--pdf-red);
+  --bg-accent: var(--pdf-green);
+  --text-primary: var(--pdf-red);
+  --text-ink: var(--pdf-black);
+  --text-on-red: var(--pdf-white);
+  --text-on-red-yellow: var(--pdf-yellow);
+  --text-on-green: var(--pdf-yellow);
+  --border-rule: 1.5px solid #000000;
+  --border-red-rule: 1.5px solid #BA1D17;
+
+  /* Exact Proposal Drop Shadows */
+  --shadow-block: 7px 7px 14px rgba(0, 0, 0, 0.28);
+  --shadow-block-lg: 9px 9px 18px rgba(0, 0, 0, 0.3);
+  --shadow-badge-text: 3px 3px 0 rgba(0, 0, 0, 0.44);
+  --shadow-hero-text: 2px 2px 0 rgba(0, 0, 0, 0.58);
+  --shadow-starburst: drop-shadow(6px 7px 9px rgba(0, 0, 0, 0.34));
+
+  /* Fonts matching Proposal PDF */
+  --font-display: 'Oswald', 'Arial Narrow', Impact, sans-serif;
+  --font-geo: 'Jost', 'Futura', 'Century Gothic', sans-serif;
+
+  /* Casa Momo Motion Physics */
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-snap: cubic-bezier(0.77, 0, 0.175, 1);
+  --dur-fast: 240ms;
+  --dur-roll: 400ms;
+  --dur-reveal: 850ms;
+  --dur-unclip: 1050ms;
+
+  /* Spacing & Sizing */
+  --slide-bar-height: 60px;
+  --max-width: 1440px;
+  --z-base: 1;
+  --z-seam: 12;
+  --z-rail: 40;
+  --z-header: 60;
+  --z-drawer: 80;
+  --z-cursor: 100;
+}

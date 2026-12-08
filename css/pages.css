@@ -1,0 +1,1417 @@
+/* ==========================================================================
+   Fruits of Life — Proposal Slide Deck (Slides 1–8) + Secondary Subpages
+   Exact 8-Page Proposal Layout Translated to Responsive Web
+   ========================================================================== */
+
+.proposal-deck {
+  width: 100%;
+}
+
+.proposal-slide {
+  position: relative;
+  width: 100%;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--pdf-yellow);
+  overflow: hidden;
+  border-bottom: 1.5px solid var(--pdf-black);
+}
+
+.proposal-slide:last-child {
+  border-bottom: none;
+}
+
+.slide-canvas {
+  position: relative;
+  flex: 1 1 auto;
+  width: 100%;
+  min-height: 0;
+}
+
+/* ==========================================================================
+   SLIDE 1 — HERO COVER
+   ========================================================================== */
+.slide-cover .slide-canvas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100svh;
+}
+
+.hero-pane-left,
+.hero-pane-right {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 50vh;
+  overflow: hidden;
+}
+
+.hero-pane-left img,
+.hero-pane-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-card {
+  position: absolute;
+  left: 5.2%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: min(46.8%, 670px);
+  background-color: var(--pdf-yellow);
+  padding: clamp(1.8rem, 4.2vw, 3.6rem) clamp(1.8rem, 4vw, 3.5rem);
+  z-index: var(--z-seam);
+  box-shadow: 8px 8px 22px rgba(0, 0, 0, 0.24);
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(3.6rem, 8.6vw, 7.6rem);
+  line-height: 0.96;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: var(--pdf-red);
+}
+
+.hero-title-line {
+  display: block;
+}
+
+.hero-divider {
+  width: 100%;
+  height: 1.5px;
+  background-color: var(--pdf-red);
+  margin: clamp(1rem, 2.2vw, 1.85rem) 0 clamp(0.85rem, 1.7vw, 1.45rem);
+}
+
+.hero-subtitle {
+  font-family: var(--font-geo);
+  font-weight: 500;
+  font-size: clamp(0.85rem, 1.6vw, 1.42rem);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--pdf-red);
+}
+
+/* ==========================================================================
+   SLIDE 2 — ABOUT US
+   ========================================================================== */
+.slide-about .slide-canvas {
+  display: grid;
+  grid-template-columns: 42.5% 57.5%;
+  height: calc(100svh - var(--slide-bar-height));
+  min-height: 520px;
+}
+
+.slide-photo-col {
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  min-height: calc(100svh - var(--slide-bar-height));
+}
+
+.slide-photo-col img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.slide-about-yellow {
+  position: relative;
+  background-color: var(--pdf-yellow);
+  display: flex;
+  align-items: center;
+  padding: clamp(1.75rem, 4.5svh, 3.4rem) clamp(1.75rem, 3.6vw, 3.4rem) clamp(1.75rem, 4.5svh, 3.4rem) 41%;
+}
+
+.about-seam-badge {
+  position: absolute;
+  left: 36.2%;
+  top: 35%;
+  transform: translateY(-50%);
+  width: clamp(235px, 27.5%, 405px);
+  padding: clamp(1.5rem, 2.8vw, 2.5rem) clamp(1.75rem, 3.1vw, 2.9rem);
+  background-color: var(--pdf-red);
+  box-shadow: var(--shadow-block);
+  z-index: var(--z-seam);
+  text-align: center;
+}
+
+.about-seam-badge h2 {
+  font-family: var(--font-geo);
+  font-weight: 700;
+  font-size: clamp(2.35rem, min(4.25vw, 6.4svh), 4.05rem);
+  line-height: 1.05;
+  color: var(--pdf-yellow);
+  text-transform: uppercase;
+  text-shadow: var(--shadow-badge-text);
+}
+
+.about-copy-stack {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1.25rem, 2.4vw, 2.2rem);
+  max-width: 640px;
+}
+
+.about-copy-stack p {
+  font-family: var(--font-geo);
+  font-weight: 700;
+  font-size: clamp(1.06rem, min(1.55vw, 2.5svh), 1.48rem);
+  line-height: 1.42;
+  letter-spacing: 0.022em;
+  text-transform: uppercase;
+  color: var(--pdf-red);
+}
+
+/* ==========================================================================
+   SLIDE 3 — ABOUT THE PRODUCT
+   ========================================================================== */
+.slide-product .slide-canvas {
+  display: grid;
+  grid-template-columns: 53% 47%;
+  height: calc(100svh - var(--slide-bar-height));
+  min-height: 540px;
+}
+
+.slide-product .slide-photo-col img {
+  object-position: center 14%;
+}
+
+.slide-product-yellow {
+  position: relative;
+  background-color: var(--pdf-yellow);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: calc((100svh - var(--slide-bar-height)) * 0.315) clamp(1.75rem, 3.6vw, 3.2rem)
+    calc((100svh - var(--slide-bar-height)) * 0.35) clamp(2rem, 4.2vw, 3.8rem);
+}
+
+.product-seam-badge {
+  position: absolute;
+  left: 33%;
+  top: 6.5%;
+  transform: none;
+  width: clamp(275px, 31.5%, 450px);
+  background-color: var(--pdf-red);
+  box-shadow: var(--shadow-block);
+  padding: clamp(1.1rem, 2.2vw, 1.85rem) clamp(1.25rem, 2.4vw, 2.1rem);
+  z-index: var(--z-seam);
+}
+
+.product-seam-badge h2 {
+  font-family: var(--font-geo);
+  font-weight: 700;
+  font-size: clamp(2.15rem, 3.85vw, 3.6rem);
+  line-height: 1.05;
+  text-align: left;
+  color: var(--pdf-yellow);
+  text-transform: uppercase;
+  text-shadow: var(--shadow-badge-text);
+}
+
+.product-the-starburst {
+  position: absolute;
+  top: 8%;
+  right: 6%;
+  width: clamp(78px, 7.6vw, 112px);
+  height: clamp(78px, 7.6vw, 112px);
+  display: grid;
+  place-items: center;
+}
+
+.product-the-starburst svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.product-the-starburst span {
+  position: relative;
+  z-index: 2;
+  font-family: var(--font-geo);
+  font-weight: 700;
+  font-size: clamp(0.95rem, 1.35vw, 1.28rem);
+  color: var(--pdf-red);
+  text-transform: uppercase;
+}
+
+.product-upper-copy {
+  font-family: var(--font-geo);
+  font-weight: 700;
+  font-size: clamp(1.08rem, min(1.62vw, calc((100svh - var(--slide-bar-height)) * 0.032)), 1.54rem);
+  line-height: 1.4;
+  letter-spacing: 0.022em;
+  text-transform: uppercase;
+  color: var(--pdf-red);
+  max-width: none;
+}
+
+/* Staggered Bottom Red Strips on Slide 3 */
+.product-bottom-strips {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: clamp(0.85rem, 2.2svh, 1.65rem);
+  z-index: var(--z-seam);
+  pointer-events: none;
+}
+
+.product-strip-1 {
+  position: relative;
+  z-index: 2;
+  margin-left: 25%;
+  width: fit-content;
+  max-width: 56%;
+  background-color: var(--pdf-red);
+  box-shadow: var(--shadow-block);
+  padding: clamp(0.9rem, 1.7vw, 1.45rem) clamp(1.5rem, 2.8vw, 2.6rem);
+}
+
+.product-strip-1 p {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.5rem, min(2.9vw, calc((100svh - var(--slide-bar-height)) * 0.052)), 2.75rem);
+  line-height: 1.05;
+  color: var(--pdf-white);
+  text-transform: uppercase;
+  text-align: left;
+}
+
+.product-strip-2 {
+  position: relative;
+  z-index: 1;
+  margin-left: 36%;
+  margin-top: -0.3rem;
+  width: fit-content;
+  max-width: 58%;
+  background-color: var(--pdf-red);
+  box-shadow: var(--shadow-block);
+  padding: clamp(0.85rem, 1.55vw, 1.3rem) clamp(1.4rem, 2.6vw, 2.4rem);
+}
+
+.product-strip-2 p {
+  font-family: var(--font-geo);
+  font-weight: 700;
+  font-size: clamp(0.95rem, min(1.42vw, calc((100svh - var(--slide-bar-height)) * 0.026)), 1.34rem);
+  line-height: 1.36;
+  letter-spacing: 0.02em;
+  color: var(--pdf-white);
+  text-transform: uppercase;
+  text-align: left;
+}
+
+/* ==========================================================================
+   SLIDE 4 — PRODUCT RANGE
+   ========================================================================== */
+.slide-range .slide-canvas {
+  display: grid;
+  grid-template-columns: 36.8% 63.2%;
+  height: calc(100svh - var(--slide-bar-height));
+  min-height: 540px;
+}
+
+.slide-range-yellow {
+  position: relative;
+  background-color: var(--pdf-yellow);
+  padding: clamp(1.65rem, 4svh, 3rem) clamp(1.5rem, 3.4vw, 3.2rem)
+    calc((100svh - var(--slide-bar-height)) * 0.22) clamp(1.65rem, 3.4vw, 3rem);
+  display: grid;
+  grid-template-columns: 44% 56%;
+  grid-template-rows: auto auto;
+  column-gap: clamp(1.2rem, 2.5vw, 2.2rem);
+  row-gap: clamp(1rem, 2.4svh, 1.9rem);
+  align-content: start;
+}
+
+.range-seam-badge {
+  grid-column: 1;
+  grid-row: 1;
+  margin-left: clamp(-7.5rem, -7.5vw, -3rem);
+  align-self: start;
+  width: clamp(255px, 27.5vw, 415px);
+  background-color: var(--pdf-red);
+  box-shadow: var(--shadow-block);
+  padding: clamp(1.4rem, 2.5vw, 2.25rem) clamp(1.55rem, 2.8vw, 2.45rem);
+  z-index: var(--z-seam);
+  text-align: center;
+}
+
+.range-seam-badge h2 {
+  font-family: var(--font-geo);
+  font-weight: 700;
+  font-size: clamp(2.25rem, min(4.05vw, 6.2svh), 3.85rem);
+  line-height: 1.04;
+  color: var(--pdf-yellow);
+  text-transform: uppercase;
+  text-shadow: var(--shadow-badge-text);
+}
+
+.range-col-desserts {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.range-col-beverages {
+  grid-column: 1;
+  grid-row: 2;
+  padding-left: 0;
+}
+
+.range-col-custom {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.range-green-bar {
+  width: fit-content;
+  max-width: 100%;
+  background-color: var(--pdf-green);
+  box-shadow: var(--shadow-block);
+  padding: clamp(0.42rem, 0.85vw, 0.68rem) clamp(0.95rem, 1.8vw, 1.5rem);
+  margin-bottom: clamp(0.65rem, 1.25vw, 1.05rem);
+  text-align: left;
+}
+
+.range-green-bar h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.25rem, 2.15vw, 1.95rem);
+  line-height: 1.05;
+  color: var(--pdf-yellow);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.range-bullet-list {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(0.32rem, 0.65vw, 0.55rem);
+  padding-left: 1.25rem;
+}
+
+.range-bullet-list li {
+  position: relative;
+  font-family: var(--font-geo);
+  font-weight: 700;
+  font-size: clamp(0.84rem, 1.18vw, 1.08rem);
+  line-height: 1.32;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--pdf-red);
+}
+
+.range-bullet-list li::before {
+  content: '•';
+  position: absolute;
+  left: -1rem;
+  color: var(--pdf-red);
+  font-weight: 700;
+}
+
+.range-footer-banner {
+  position: absolute;
+  left: 22.5%;
+  right: 3.5%;
+  width: auto;
+  max-width: none;
+  bottom: clamp(0.9rem, 2.3svh, 1.75rem);
+  background-color: var(--pdf-red);
+  box-shadow: var(--shadow-block);
+  padding: clamp(1rem, 1.85vw, 1.55rem) clamp(1.6rem, 3vw, 2.8rem);
+  z-index: var(--z-seam);
+  text-align: center;
+}
+
+.range-footer-banner p {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.5rem, min(2.95vw, calc((100svh - var(--slide-bar-height)) * 0.052)), 2.8rem);
+  line-height: 1.06;
+  color: var(--pdf-white);
+  text-transform: uppercase;
+  text-align: center;
+}
+
+/* ==========================================================================
+   SLIDE 5 — ZERO-COST INSTALLATION AND OPERATION
+   ========================================================================== */
+.slide-zero .slide-canvas {
+  position: relative;
+  display: block;
+  height: calc(100svh - var(--slide-bar-height));
+  min-height: 500px;
+  padding: 0;
+  overflow: hidden;
+}
+
+.zero-circle-frame {
+  position: absolute;
+  left: 11.5%;
+  top: 53%;
+  transform: translateY(-50%);
+  width: min(41vw, calc((100svh - var(--slide-bar-height)) * 0.78));
+  max-width: 600px;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  overflow: hidden;
+  opacity: 1;
+  visibility: visible;
+  z-index: 2;
+  box-shadow: none;
+}
+
+.zero-circle-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  opacity: 1;
+  visibility: visible;
+  object-fit: cover;
+  object-position: center 50%;
+}
+
+.zero-right-col {
+  display: contents;
+}
+
+.zero-headline {
+  position: absolute;
+  left: 16%;
+  right: 3.5%;
+  top: 8.5%;
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.1rem, min(5.1vw, calc((100svh - var(--slide-bar-height)) * 0.098)), 5.2rem);
+  line-height: 0.98;
+  letter-spacing: 0.005em;
+  color: #FF0000;
+  text-transform: uppercase;
+  text-align: left;
+  text-shadow: 2.5px 2.5px 0 rgba(0, 0, 0, 0.74);
+  white-space: nowrap;
+  z-index: var(--z-seam);
+}
+
+.zero-red-box {
+  position: absolute;
+  left: 55.5%;
+  right: 3.8%;
+  top: 28.5%;
+  bottom: 13.5%;
+  width: auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: var(--pdf-red);
+  box-shadow: 5px 5px 12px rgba(0, 0, 0, 0.28);
+  padding: clamp(1rem, 2.2vw, 2.1rem) clamp(1.25rem, 2.5vw, 2.45rem);
+  z-index: 4;
+}
+
+.zero-red-box p {
+  font-family: var(--font-geo);
+  font-weight: 700;
+  font-size: clamp(0.95rem, min(1.98vw, calc((100svh - var(--slide-bar-height)) * 0.039)), 1.95rem);
+  line-height: 1.34;
+  letter-spacing: 0.015em;
+  color: var(--pdf-yellow);
+  text-transform: uppercase;
+}
+
+.zero-indent {
+  display: inline-block;
+  padding-left: 3.35em;
+}
+
+.slide-zero .slide-bar-brand {
+  justify-content: flex-start;
+  text-align: left;
+  padding-left: clamp(1rem, 2.2vw, 2rem);
+}
+
+/* ==========================================================================
+   SLIDE 6 — AUTOMATED EXPIRY MANAGEMENT TECHNOLOGY
+   ========================================================================== */
+.slide-expiry .slide-canvas {
+  display: grid;
+  grid-template-columns: 36.8% 63.2%;
+  align-items: stretch;
+  height: calc(100svh - var(--slide-bar-height));
+  min-height: 540px;
+  padding: 0;
+  gap: 0;
+}
+
+.expiry-photo-frame {
+  width: 100%;
+  height: 100%;
+  min-height: calc(100svh - var(--slide-bar-height));
+  overflow: hidden;
+  box-shadow: none;
+  opacity: 1;
+}
+
+.expiry-photo-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.expiry-right-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: clamp(1.8rem, 4svh, 3.2rem);
+  align-items: stretch;
+  padding: clamp(2rem, 5svh, 3.8rem) clamp(2rem, 4.5vw, 4.2rem);
+}
+
+.expiry-red-banner {
+  width: 100%;
+  background-color: var(--pdf-red);
+  box-shadow: var(--shadow-block);
+  padding: clamp(1.15rem, 2.2vw, 1.9rem) clamp(1.5rem, 3vw, 2.8rem);
+  text-align: center;
+}
+
+.expiry-red-banner h2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2rem, 3.9vw, 3.55rem);
+  line-height: 1.05;
+  color: var(--pdf-white);
+  text-transform: uppercase;
+}
+
+.expiry-copy {
+  max-width: none;
+  width: 100%;
+  font-family: var(--font-geo);
+  font-weight: 700;
+  font-size: clamp(1.12rem, min(1.82vw, calc((100svh - var(--slide-bar-height)) * 0.036)), 1.75rem);
+  line-height: 1.48;
+  letter-spacing: 0.024em;
+  color: var(--pdf-red);
+  text-transform: uppercase;
+}
+
+/* ==========================================================================
+   SLIDE 7 — SITE REQUIREMENTS
+   ========================================================================== */
+.slide-site .slide-canvas {
+  display: grid;
+  grid-template-columns: 44% 56%;
+  align-items: center;
+  min-height: calc(100svh - var(--slide-bar-height));
+  padding-right: clamp(1.75rem, 5vw, 4.8rem);
+}
+
+.site-starburst-wrap {
+  position: relative;
+  width: 112%;
+  margin-left: -14%;
+  aspect-ratio: 1 / 1;
+  max-height: calc(100svh - var(--slide-bar-height) - 1rem);
+  display: grid;
+  place-items: center;
+}
+
+.site-starburst-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  filter: var(--shadow-starburst);
+}
+
+.site-starburst-title {
+  position: relative;
+  z-index: 2;
+  padding-left: 3%;
+  margin-left: -4%;
+  max-width: 74%;
+  text-align: center;
+}
+
+.site-starburst-title h2 {
+  font-family: var(--font-geo);
+  font-weight: 700;
+  font-size: clamp(1.75rem, min(3.35vw, 5.4svh), 3.15rem);
+  line-height: 1.04;
+  color: var(--pdf-yellow);
+  text-transform: uppercase;
+  text-shadow: var(--shadow-badge-text);
+}
+
+.site-right-col {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1.4rem, 2.8vw, 2.4rem);
+  padding: clamp(1.5rem, 3vw, 2.5rem) 0;
+}
+
+.site-green-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(150px, 240px));
+  gap: clamp(1rem, 2.4vw, 2.1rem);
+  justify-content: center;
+}
+
+.site-green-square {
+  aspect-ratio: 1.12 / 1;
+  background-color: var(--pdf-green);
+  box-shadow: var(--shadow-block);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 1rem;
+  transition: transform var(--dur-fast) var(--ease-expo);
+}
+
+.site-green-square:hover {
+  transform: translate(-3px, -3px);
+}
+
+.site-spec-k {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.65rem, 2.75vw, 2.55rem);
+  line-height: 1;
+  color: var(--pdf-yellow);
+  text-transform: uppercase;
+}
+
+.site-spec-v {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2rem, 3.3vw, 3.05rem);
+  line-height: 1;
+  color: var(--pdf-yellow);
+  text-transform: uppercase;
+}
+
+.site-red-note {
+  background-color: var(--pdf-red);
+  box-shadow: var(--shadow-block);
+  padding: clamp(0.85rem, 1.5vw, 1.25rem) clamp(1.35rem, 2.6vw, 2.4rem);
+}
+
+.site-red-note p {
+  font-family: var(--font-geo);
+  font-weight: 500;
+  font-size: clamp(0.95rem, 1.38vw, 1.32rem);
+  line-height: 1.38;
+  color: var(--pdf-white);
+}
+
+/* ==========================================================================
+   SLIDE 8 — NEXT STEPS & CONTACT BAR
+   ========================================================================== */
+.slide-next {
+  position: relative;
+  min-height: 100svh;
+  background-color: var(--pdf-black);
+}
+
+.next-bg-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.next-bg-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.12) 0%,
+    rgba(0, 0, 0, 0.22) 45%,
+    rgba(0, 0, 0, 0.46) 100%
+  );
+  pointer-events: none;
+}
+
+.next-content {
+  position: relative;
+  z-index: 4;
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(2rem, 4.5vw, 3.8rem) clamp(2rem, 5vw, 4.8rem) clamp(1.5rem, 3.5vw, 2.5rem);
+}
+
+.next-top-heading {
+  font-family: var(--font-geo);
+  font-weight: 600;
+  font-size: clamp(2.8rem, 6.2vw, 5.4rem);
+  line-height: 1;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--pdf-white);
+  text-shadow: 0 3px 16px rgba(0, 0, 0, 0.42);
+}
+
+.next-body-block {
+  align-self: flex-end;
+  max-width: 780px;
+  margin: auto 0;
+  padding: 1.5rem 0;
+}
+
+.next-body-block p {
+  font-family: var(--font-geo);
+  font-weight: 600;
+  font-size: clamp(1.16rem, min(1.88vw, 3.1svh), 1.76rem);
+  line-height: 1.44;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--pdf-white);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
+}
+
+.next-frosted-footer {
+  position: relative;
+  z-index: 4;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: var(--pdf-frosted);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  padding: clamp(1.1rem, 2.2vw, 1.8rem) clamp(1.5rem, 4.5vw, 4rem);
+  gap: clamp(1rem, 3vw, 2.5rem);
+  align-items: center;
+}
+
+.next-footer-col-left {
+  padding-right: clamp(1rem, 2.5vw, 2.5rem);
+  border-right: 1px solid rgba(255, 255, 255, 0.48);
+  text-align: center;
+}
+
+.next-footer-col-right {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.next-footer-text {
+  font-family: var(--font-geo);
+  font-weight: 500;
+  font-size: clamp(0.84rem, 1.25vw, 1.15rem);
+  line-height: 1.4;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--pdf-white);
+}
+
+.next-footer-link {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS (Tablet & Mobile Reflow without Distortion)
+   ========================================================================== */
+@media (max-width: 900px) {
+  .proposal-slide {
+    min-height: auto;
+  }
+
+  /* Slide 1 Mobile */
+  .slide-cover .slide-canvas {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .hero-pane-left,
+  .hero-pane-right {
+    min-height: 36vh;
+    max-height: 44vh;
+  }
+
+  .hero-card {
+    position: relative;
+    left: auto;
+    top: auto;
+    transform: none;
+    width: calc(100% - 2rem);
+    margin: -3.5rem auto -2rem;
+  }
+
+  /* Slides 2–7 Mobile */
+  .slide-about .slide-canvas,
+  .slide-product .slide-canvas,
+  .slide-range .slide-canvas,
+  .slide-zero .slide-canvas,
+  .slide-expiry .slide-canvas,
+  .slide-site .slide-canvas {
+    grid-template-columns: 1fr;
+    height: auto;
+    min-height: auto;
+  }
+
+  .slide-photo-col {
+    height: 320px;
+    min-height: 320px;
+  }
+
+  .about-seam-badge,
+  .product-seam-badge,
+  .range-seam-badge {
+    position: relative;
+    left: auto;
+    top: auto;
+    transform: none;
+    margin: -2.5rem auto 1.5rem;
+    width: calc(100% - 2rem);
+    max-width: 360px;
+  }
+
+  .product-seam-badge h2 {
+    text-align: center;
+  }
+
+  .product-the-starburst {
+    top: -18px;
+    right: -8px;
+  }
+
+  .slide-about-yellow,
+  .slide-product-yellow {
+    padding: 0 1.25rem 2.5rem;
+  }
+
+  /* Slide 3 Mobile */
+  .product-upper-copy {
+    margin-bottom: 1.5rem;
+    max-width: none;
+  }
+
+  .product-bottom-strips {
+    position: relative;
+    bottom: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+  }
+
+  .product-strip-1,
+  .product-strip-2 {
+    margin-left: 0;
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .product-strip-1 p,
+  .product-strip-2 p {
+    text-align: center;
+  }
+
+  /* Slide 4 Mobile */
+  .slide-range-yellow {
+    grid-template-columns: 1fr;
+    padding: 0 1.25rem 2rem;
+    gap: 1.4rem;
+  }
+
+  .range-col-desserts,
+  .range-col-beverages,
+  .range-col-custom {
+    grid-column: 1;
+    grid-row: auto;
+    padding-left: 0;
+  }
+
+  .range-green-bar {
+    width: 100%;
+    text-align: center;
+  }
+
+  .range-footer-banner {
+    position: relative;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+    margin-top: 1rem;
+  }
+
+  /* Slide 5 Mobile */
+  .slide-zero .slide-canvas {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 2rem 1.25rem;
+  }
+
+  .zero-circle-frame {
+    position: relative;
+    left: auto;
+    top: auto;
+    transform: none;
+    width: min(100%, 340px);
+  }
+
+  .zero-right-col {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.25rem;
+    width: 100%;
+  }
+
+  .zero-headline {
+    position: relative;
+    left: auto;
+    right: auto;
+    top: auto;
+    margin-left: 0;
+    text-align: center;
+    white-space: normal;
+    font-size: clamp(2rem, 7.5vw, 3.2rem);
+  }
+
+  .zero-red-box {
+    position: relative;
+    left: auto;
+    right: auto;
+    top: auto;
+    bottom: auto;
+    width: 100%;
+  }
+
+  .zero-red-box p {
+    font-size: clamp(0.95rem, 3.4vw, 1.35rem);
+  }
+
+  /* Slide 6 Mobile */
+  .slide-expiry .slide-canvas {
+    padding: 0;
+    gap: 1.5rem;
+  }
+
+  .expiry-photo-frame {
+    height: 320px;
+    min-height: 320px;
+  }
+
+  .expiry-right-col {
+    padding: 0 1.25rem 2.25rem;
+  }
+
+  /* Slide 7 Mobile */
+  .slide-site .slide-canvas {
+    padding: 1.5rem 1.25rem 2.25rem;
+  }
+
+  .site-starburst-wrap {
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
+  }
+
+  .site-starburst-title {
+    padding-left: 0;
+    margin-left: 0;
+    max-width: 82%;
+  }
+
+  .site-green-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Slide 8 Mobile */
+  .next-body-block {
+    align-self: flex-start;
+    margin: 2rem 0;
+  }
+
+  .next-frosted-footer {
+    grid-template-columns: 1fr;
+  }
+
+  .next-footer-col-left {
+    padding-right: 0;
+    padding-bottom: 1rem;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+  }
+}
+
+/* ==========================================================================
+   SECONDARY PAGES (/pages/products.html, about.html, contact.html, etc.)
+   ========================================================================== */
+.page-hero {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: clamp(2.5rem, 6vw, 4.5rem) clamp(20px, 4vw, 48px) 2rem;
+  border-bottom: 1.5px solid var(--pdf-black);
+}
+
+.page-hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 6vw, 5.2rem);
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 0.98;
+  color: var(--pdf-red);
+  margin-bottom: 1rem;
+}
+
+.page-hero-lead {
+  max-width: 680px;
+}
+
+.filter-bar {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1.5rem clamp(20px, 4vw, 48px);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1.5px solid var(--pdf-black);
+}
+
+.filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.filter-tab {
+  padding: 0.55rem 1.05rem;
+  border: 1.5px solid var(--pdf-black);
+  background-color: var(--pdf-yellow);
+  color: var(--pdf-black);
+  font-family: var(--font-geo);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  transition:
+    background-color var(--dur-fast) var(--ease-expo),
+    color var(--dur-fast) var(--ease-expo);
+}
+
+.filter-tab.is-active,
+.filter-tab:hover {
+  background-color: var(--pdf-red);
+  color: var(--pdf-yellow);
+}
+
+.catalogue-count {
+  font-family: var(--font-geo);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--pdf-green);
+}
+
+.showcase-section,
+.reviews-section,
+.story-split-section,
+.philosophy-section,
+.tech-pillars,
+.locations-section,
+.split-form-section,
+#detail-mount {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: clamp(2.5rem, 5vw, 4rem) clamp(20px, 4vw, 48px);
+}
+
+.alternating-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.reviews-section {
+  overflow: hidden;
+  border-top: 1.5px solid var(--pdf-black);
+}
+
+.reviews-header,
+.section-header-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+}
+
+.section-title-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.story-split-section,
+.locations-section,
+.split-form-section,
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: start;
+}
+
+.story-sticky-col,
+.locations-copy,
+.detail-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.story-photo,
+.locations-photo,
+.detail-media {
+  border: 1.5px solid var(--pdf-black);
+  box-shadow: var(--shadow-block);
+  overflow: hidden;
+}
+
+.story-photo img,
+.locations-photo img,
+.detail-media img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.locations-gallery {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.menu-catalogue-columns {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.menu-category-block {
+  padding: 1.5rem;
+  background-color: var(--pdf-yellow);
+  border: 1.5px solid var(--pdf-black);
+  box-shadow: var(--shadow-block);
+}
+
+.menu-category-title {
+  display: block;
+  background-color: var(--pdf-green);
+  color: var(--pdf-yellow);
+  padding: 0.45rem 0.9rem;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.menu-item-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-family: var(--font-geo);
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  color: var(--pdf-red);
+}
+
+.tech-pillars {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.tech-card,
+.config-summary-box,
+.form-panel {
+  padding: 2rem;
+  border: 1.5px solid var(--pdf-black);
+  box-shadow: var(--shadow-block);
+  background-color: var(--pdf-yellow);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.site-spec-strip,
+.detail-specs-table {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.85rem;
+}
+
+.site-spec-cell {
+  background-color: var(--pdf-green);
+  color: var(--pdf-yellow);
+  padding: 1rem;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+.site-spec-label {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.site-spec-val {
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+
+.detail-spec-box {
+  padding: 0.9rem 1rem;
+  border: 1.5px solid var(--pdf-black);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.detail-spec-k {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--pdf-green);
+}
+
+.detail-spec-v {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--pdf-red);
+  word-break: break-word;
+}
+
+.detail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding-left: 1.1rem;
+  font-weight: 600;
+  color: var(--pdf-black);
+}
+
+.detail-list li::before {
+  content: '• ';
+  color: var(--pdf-red);
+}
+
+.config-summary-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+  font-size: 0.9rem;
+  color: var(--pdf-black);
+}
+
+.field-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.field-group.is-full {
+  grid-column: 1 / -1;
+}
+
+.field-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--pdf-black);
+}
+
+.field-input,
+.field-select,
+.field-textarea {
+  width: 100%;
+  padding: 0.72rem 0.85rem;
+  background-color: var(--pdf-white);
+  color: var(--pdf-black);
+  border: 1.5px solid var(--pdf-black);
+}
+
+.field-error {
+  display: none;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--pdf-red);
+}
+
+.field-group.has-error .field-error {
+  display: block;
+}
+
+.field-group.has-error .field-input,
+.field-group.has-error .field-select,
+.field-group.has-error .field-textarea {
+  border-color: var(--pdf-red);
+}
+
+.form-confirmation {
+  display: none;
+  margin-top: 1.25rem;
+  padding: 1.1rem;
+  background-color: var(--pdf-green);
+  color: var(--pdf-yellow);
+  border: 1.5px solid var(--pdf-black);
+}
+
+.form-confirmation.is-visible {
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .alternating-grid,
+  .story-split-section,
+  .locations-section,
+  .split-form-section,
+  .detail-grid,
+  .menu-catalogue-columns,
+  .tech-pillars,
+  .field-grid {
+    grid-template-columns: 1fr;
+  }
+}
